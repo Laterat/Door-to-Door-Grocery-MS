@@ -1,0 +1,6 @@
+    
+
+mainApplication ------SphlashScreen---------LAndingPAge----------- AdminLoginPAge---AdminDashboard
+                                                       ------------CustomerLoginRegisterPAge----CustomerDashboard
+                                                       ------------MAnagerLoginRegisterPage---managerDashboard
+                                                       ------------AgentLoginRegisterPAge---AgentDashboard                                                                                                                                                                                      
